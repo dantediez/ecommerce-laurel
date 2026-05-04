@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Harina Integral",
+    "price": 500,
+    "image": "https://via.placeholder.com/300x300?text=Harina+Integral",
+    "description": "Harina 100% integral, ideal para panes y repostería saludable. 1kg.",
+    "category": "Almacén"
+  },
+  {
+    "id": 2,
+    "name": "Miel Orgánica",
+    "price": 800,
+    "image": "https://via.placeholder.com/300x300?text=Miel+Orgánica",
+    "description": "Miel pura de abeja, sin aditivos. 500g.",
+    "category": "Almacén"
+  },
+  {
+    "id": 3,
+    "name": "Avena en Hojuelas",
+    "price": 300,
+    "image": "https://via.placeholder.com/300x300?text=Avena",
+    "description": "Avena en hojuelas, ideal para desayunos. 1kg.",
+    "category": "Desayunos"
+  },
+  {
+    "id": 4,
+    "name": "Semillas de Chía",
+    "price": 600,
+    "image": "https://via.placeholder.com/300x300?text=Semillas+de+Chía",
+    "description": "Semillas de chía ricas en omega-3. 200g.",
+    "category": "Semillas"
+  },
+  {
+    "id": 5,
+    "name": "Quinoa Blanca",
+    "price": 700,
+    "image": "https://via.placeholder.com/300x300?text=Quinoa+Blanca",
+    "description": "Quinoa blanca, proteína vegetal completa. 500g.",
+    "category": "Almacén"
+  },
+  {
+    "id": 6,
+    "name": "Aceite de Coco Virgen",
+    "price": 1200,
+    "image": "https://via.placeholder.com/300x300?text=Aceite+de+Coco",
+    "description": "Aceite de coco virgen extra, ideal para cocinar. 500ml.",
+    "category": "Aceites"
+  }
+]
